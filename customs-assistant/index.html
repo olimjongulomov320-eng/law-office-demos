@@ -1,0 +1,40 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Демо: ассистент для таможенного брокера</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#14202b;--mut:#5b6b78;--acc:#0b5cab;--line:#dde3e8}
+@media(prefers-color-scheme:dark){:root{--bg:#10171d;--card:#18222b;--ink:#e8eef3;--mut:#93a4b1;--acc:#4da3ff;--line:#2a3743}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+.demo{background:#fff3cd;color:#5c4400;padding:8px 16px;font-size:13px;text-align:center}
+.wrap{max-width:720px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0 16px}
+h1{font-size:20px;margin:0}small{color:var(--mut)}
+.lang button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 10px;border-radius:8px;cursor:pointer}
+.lang button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+#chat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;min-height:360px}
+.m{max-width:85%;padding:10px 14px;border-radius:14px;margin:8px 0;white-space:pre-wrap}
+.b{background:var(--bg)}.u{background:var(--acc);color:#fff;margin-left:auto}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.opts button{border:1px solid var(--acc);background:transparent;color:var(--acc);padding:8px 12px;border-radius:999px;cursor:pointer;font:inherit}
+form{display:flex;gap:8px;margin-top:12px}input{flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+form button{padding:10px 16px;border:0;border-radius:10px;background:var(--acc);color:#fff;font:inherit;cursor:pointer}
+.sum{border:1px dashed var(--acc);border-radius:10px;padding:12px;margin:8px 0;background:var(--card);white-space:pre-wrap;font-size:14px}
+footer{color:var(--mut);font-size:12px;margin-top:16px}
+</style></head><body>
+<div class="demo" id="demo"></div>
+<div class="wrap"><header><div><h1 id="title"></h1><small id="sub"></small></div><div class="lang"><button data-l="ru">RU</button><button data-l="uz">UZ</button></div></header>
+<div id="chat"></div><form id="f"><input id="in" autocomplete="off"><button id="go">→</button></form>
+<footer id="foot"></footer></div>
+<script>
+const T={ru:{demo:"Демо-концепт ассистента для таможенного брокера. Не является ботом какой-либо компании. Подготовил Олимжон Гуломов. Тексты и правила заменим вашими.",title:"Ассистент по таможенному оформлению",sub:"Приём заявки и ответы на частые вопросы",hi:"Здравствуйте! Я помогу оформить заявку на таможенное оформление и отвечу на частые вопросы. Что вас интересует?",menu:["Оставить заявку","Какие документы нужны?","Сколько это займёт?"],q:["Что за груз? (например: одежда, запчасти, продукты)","Откуда или куда везёте? (страна)","Примерный вес или объём?","Как к вам обращаться?","Телефон или Telegram для связи?"],docs:"Обычно для оформления нужны: контракт, инвойс, упаковочный лист, транспортные документы (CMR/накладная), сертификат происхождения при необходимости. Точный список зависит от груза и кода ТН ВЭД — менеджер уточнит.\n\n(Пример текста: в реальном боте будут правила вашей компании.)",time:"Сроки зависят от груза и полноты документов: чаще всего это от одного до нескольких рабочих дней. Точнее скажет менеджер после заявки.\n\n(Пример текста: на реальном сайте будут ваши сроки.)",sum:"Заявка принята (в демо она никуда не отправляется). В реальной версии менеджер получит в Telegram:",fin:"Менеджер свяжется с вами в рабочее время. Хотите задать ещё вопрос?",ph:"Напишите ответ...",foot:"Демо · не является публичной офертой · данные не сохраняются и не отправляются",labels:["Груз","Страна","Вес/объём","Имя","Контакт"]},
+uz:{demo:"Bojxona brokeri uchun yordamchi demo-konsepti. Biror kompaniyaning boti emas. Tayyorlagan: Olimjon G'ulomov. Matnlar va qoidalar sizniki bilan almashtiriladi.",title:"Bojxona rasmiylashtiruvi yordamchisi",sub:"Ariza qabul qilish va tez-tez so'raladigan savollar",hi:"Assalomu alaykum! Bojxona rasmiylashtiruvi uchun ariza qoldirishga va savollarga javob berishga yordam beraman. Nima qiziqtiradi?",menu:["Ariza qoldirish","Qanday hujjatlar kerak?","Qancha vaqt oladi?"],q:["Qanday yuk? (masalan: kiyim, ehtiyot qismlar, oziq-ovqat)","Qaysi mamlakatdan yoki qayerga?","Taxminiy og'irlik yoki hajm?","Ismingiz?","Aloqa uchun telefon yoki Telegram?"],docs:"Odatda kerak: shartnoma, invoys, qadoqlash varaqasi, transport hujjatlari (CMR/yuk xati), kerak bo'lsa kelib chiqish sertifikati. Aniq ro'yxat yuk turi va TIF TN kodiga bog'liq — menejer aniqlashtiradi.\n\n(Namuna matn: haqiqiy botda kompaniyangiz qoidalari bo'ladi.)",time:"Muddat yuk va hujjatlar to'liqligiga bog'liq: odatda bir necha ish kuni. Aniqrog'ini menejer arizadan keyin aytadi.\n\n(Namuna matn.)",sum:"Ariza qabul qilindi (demoda hech qayerga yuborilmaydi). Haqiqiy versiyada menejer Telegramda oladi:",fin:"Menejer ish vaqtida siz bilan bog'lanadi. Yana savol bormi?",ph:"Javobingizni yozing...",foot:"Demo · ommaviy oferta emas · ma'lumotlar saqlanmaydi va yuborilmaydi",labels:["Yuk","Mamlakat","Og'irlik/hajm","Ism","Aloqa"]}};
+let L=localStorage.getItem('l')||'ru',step=-1,ans=[];const chat=document.getElementById('chat'),inp=document.getElementById('in');
+function add(t,c){const d=document.createElement('div');d.className='m '+c;d.textContent=t;chat.appendChild(d);d.scrollIntoView({block:'end'})}
+function opts(a){const d=document.createElement('div');d.className='opts';a.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{d.remove();add(t,'u');pick(i)};d.appendChild(b)});chat.appendChild(d)}
+function menu(){opts(T[L].menu)}
+function pick(i){const t=T[L];if(i==0){step=0;ans=[];add(t.q[0],'b')}else if(i==1){add(t.docs,'b');menu()}else{add(t.time,'b');menu()}}
+function render(){const t=T[L];document.documentElement.lang=L;demo.textContent=t.demo;title.textContent=t.title;sub.textContent=t.sub;foot.textContent=t.foot;inp.placeholder=t.ph;document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l==L));chat.innerHTML='';step=-1;add(t.hi,'b');menu()}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('l',L)}catch(e){}render()});
+f.onsubmit=e=>{e.preventDefault();const v=inp.value.trim();if(!v)return;inp.value='';add(v,'u');const t=T[L];if(step<0){add(t.fin.split('?')[0].includes('')?t.hi:'', 'b');menu();return}
+ans[step]=v;step++;if(step<t.q.length){add(t.q[step],'b')}else{step=-1;add(t.sum,'b');const s=document.createElement('div');s.className='sum';s.textContent=t.labels.map((l,i)=>l+': '+ans[i]).join('\n');chat.appendChild(s);add(t.fin,'b');menu()}};
+render();
+</script></body></html>
