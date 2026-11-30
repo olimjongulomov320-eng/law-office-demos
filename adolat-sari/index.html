@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>"ADOLAT SARI" адвокатская фирма — адвокатское бюро, Ташкент (демо)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1a2b;--ink2:#1b2a40;--paper:#f6f3ec;--card:#fffdf8;--brass:#b08d57;--brass2:#8a6a3b;--muted:#5d6675;--line:#e4ddd0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo{background:var(--brass);color:#fff;font-size:13px;text-align:center;padding:7px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(15,26,43,.96);backdrop-filter:blur(6px);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:700;letter-spacing:.04em}
+.logo small{display:block;font-family:Manrope;font-size:10px;letter-spacing:.25em;color:var(--brass);font-weight:600;margin-top:-4px}
+.links{display:flex;gap:26px;font-size:14px;opacity:.9}
+.links a:hover{color:var(--brass)}
+.right{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid rgba(255,255,255,.25);border-radius:6px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;font:600 12px Manrope;padding:6px 9px;cursor:pointer;opacity:.7}
+.lang button.on{background:var(--brass);opacity:1}
+.btn{display:inline-block;background:var(--brass);color:#fff;font-weight:600;font-size:14px;padding:12px 22px;border-radius:6px;border:0;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--brass2)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.4)}
+.hero{background:linear-gradient(135deg,var(--ink) 0%,var(--ink2) 100%);color:#fff;padding:96px 0 88px;position:relative;overflow:hidden}
+.hero:after{content:"§";position:absolute;right:-30px;top:-60px;font-family:"Cormorant Garamond";font-size:520px;color:rgba(176,141,87,.07);line-height:1}
+.eyebrow{color:var(--brass);font-size:12px;letter-spacing:.28em;font-weight:700;text-transform:uppercase}
+h1{font-family:"Cormorant Garamond",serif;font-size:clamp(38px,6vw,64px);line-height:1.08;font-weight:600;margin:16px 0 20px;max-width:760px}
+.hero p{font-size:18px;max-width:600px;opacity:.85}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:-40px;position:relative;z-index:2}
+.facts div{background:var(--card);padding:22px 24px}
+.facts b{display:block;font-family:"Cormorant Garamond";font-size:22px}
+.facts span{font-size:13px;color:var(--muted)}
+section{padding:84px 0}
+h2{font-family:"Cormorant Garamond",serif;font-size:clamp(30px,4vw,42px);font-weight:600;margin:10px 0 14px}
+.lead{color:var(--muted);max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px;transition:.2s}
+.card:hover{border-color:var(--brass);transform:translateY(-2px)}
+.card i{font-style:normal;font-family:"Cormorant Garamond";color:var(--brass);font-size:28px;font-weight:700}
+.card h3{font-size:17px;margin:8px 0 6px}
+.card p{font-size:14px;color:var(--muted)}
+.note{font-size:12px;color:var(--brass2);margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;counter-reset:s}
+.step{border-top:2px solid var(--brass);padding-top:16px}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:"Cormorant Garamond";font-size:30px;color:var(--brass);font-weight:700}
+.step h3{font-size:16px;margin:4px 0}.step p{font-size:14px;color:var(--muted)}
+.dark{background:var(--ink);color:#fff}
+.dark .lead{color:rgba(255,255,255,.7)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.info div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.info small{display:block;color:var(--brass);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+form{background:var(--card);color:var(--ink);border-radius:12px;padding:30px}
+form h3{font-family:"Cormorant Garamond";font-size:26px;margin-bottom:14px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+input,select,textarea{width:100%;font:15px Manrope;padding:12px 14px;border:1px solid var(--line);border-radius:6px;background:#fff}
+textarea{min-height:90px;resize:vertical}
+form .btn{width:100%;margin-top:18px}
+.ok{display:none;background:#eef6ee;color:#225c2b;border-radius:6px;padding:12px;margin-top:12px;font-size:14px}
+footer{background:#0a1220;color:rgba(255,255,255,.6);font-size:13px;padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){.links{display:none}.grid,.steps{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
+@media(max-width:560px){.grid,.steps{grid-template-columns:1fr}.right .btn{display:none}.hero{padding:64px 0 76px}}
+</style>
+</head>
+<body>
+<div class="demo" data-i="demo"></div>
+<header><div class="wrap nav">
+  <a href="#" class="logo">ADOLAT SARI<small data-i="kind"></small></a>
+  <nav class="links"><a href="#services" data-i="nServices"></a><a href="#how" data-i="nHow"></a><a href="#contact" data-i="nContact"></a></nav>
+  <div class="right">
+    <div class="lang"><button data-l="ru">RU</button><button data-l="uz">UZ</button><button data-l="en">EN</button></div>
+    <a href="#contact" class="btn" data-i="cta"></a>
+  </div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="eyebrow" data-i="eyebrow"></div>
+  <h1 data-i="h1"></h1>
+  <p data-i="sub"></p>
+  <div class="cta"><a href="#contact" class="btn" data-i="cta"></a><a href="tel:+998973440155" class="btn ghost">+998 97 344-01-55</a></div>
+</div></div>
+
+<div class="wrap"><div class="facts">
+  <div><b>Мирабад</b><span data-i="f1"></span></div>
+  <div><b data-i="f2b"></b><span data-i="f2"></span></div>
+  <div><b>RU · UZ · EN</b><span data-i="f3"></span></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <div class="eyebrow" data-i="nServices"></div>
+  <h2 data-i="sH"></h2>
+  <p class="lead" data-i="sL"></p>
+  <div class="grid" id="svc"></div>
+  <p class="note" data-i="sNote"></p>
+</div></section>
+
+<section id="how" style="padding-top:0"><div class="wrap">
+  <div class="eyebrow" data-i="nHow"></div>
+  <h2 data-i="hH"></h2>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section id="contact" class="dark"><div class="wrap contact">
+  <div>
+    <div class="eyebrow" data-i="nContact"></div>
+    <h2 data-i="cH"></h2>
+    <p class="lead" data-i="cL"></p>
+    <div class="info">
+      <div><small data-i="addr"></small>100015, Ташкент, Мирабадский район, ул. Шахрисабз, 16А/700</div>
+      <div><small data-i="tel"></small><a href="tel:+998973440155">+998 97 344-01-55</a></div>
+      <div><small data-i="hours"></small><span data-i="hoursV"></span></div>
+    </div>
+  </div>
+  <form onsubmit="event.preventDefault();document.querySelector('.ok').style.display='block';this.reset()">
+    <h3 data-i="fH"></h3>
+    <label data-i="fName"></label><input required>
+    <label data-i="fPhone"></label><input required type="tel" placeholder="+998">
+    <label data-i="fTopic"></label><select id="topics"></select>
+    <label data-i="fMsg"></label><textarea></textarea>
+    <button class="btn" data-i="fSend"></button>
+    <div class="ok" data-i="fOk"></div>
+  </form>
+</div></section>
+
+<footer><div class="wrap"><span>© "ADOLAT SARI" адвокатская фирма</span><span data-i="foot"></span></div></footer>
+
+<script>
+const T={
+ru:{demo:"Демо-концепт сайта для ADOLAT SARI. Это не официальный сайт бюро — пример, подготовленный Олимжоном Гуломовым.",kind:"АДВОКАТСКОЕ БЮРО",nServices:"Услуги",nHow:"Как мы работаем",nContact:"Контакты",cta:"Записаться на консультацию",eyebrow:"Адвокатское бюро · Ташкент",h1:"Защищаем ваши интересы в суде и в бизнесе",sub:"Консультации, представительство в судах и сопровождение сделок для граждан и компаний. Офис в Мирабадском районе Ташкента.",f1:"офис в Ташкенте",f2b:"09:00–18:00",f2:"обед 13–14",f3:"консультируем на трёх языках",sH:"С чем к нам обращаются",sL:"Разбираем ситуацию, называем риски и реальные шансы до начала работы.",sNote:"* Список услуг — пример. На реальном сайте будут ваши направления и цены.",hH:"Четыре шага от звонка до решения",cH:"Запишитесь на консультацию",cL:"Оставьте заявку — она сразу придёт адвокату в Telegram, и с вами свяжутся в рабочее время.",addr:"Адрес",tel:"Телефоны",hours:"Время работы",hoursV:"09:00–18:00, обед 13:00–14:00",fH:"Заявка на консультацию",fName:"Ваше имя",fPhone:"Телефон",fTopic:"Тема",fMsg:"Кратко опишите ситуацию",fSend:"Отправить заявку",fOk:"Спасибо! В демо заявка не отправляется. На реальном сайте она приходит адвокату в Telegram.",foot:"Демо · не является публичной офертой",
+svc:[["Гражданские споры","Договоры, долги, имущество, защита прав потребителей."],["Семейные дела","Развод, алименты, раздел имущества, споры о детях."],["Уголовная защита","Защита на следствии и в суде, обжалование приговоров."],["Сопровождение бизнеса","Регистрация, договоры, проверки, корпоративные споры."],["Трудовые споры","Увольнение, задолженность по зарплате, восстановление."],["Недвижимость","Проверка объекта, сделки купли-продажи, наследство."]],
+steps:[["Заявка","Звоните или оставляете заявку на сайте."],["Консультация","Разбираем документы и ситуацию."],["План и договор","Фиксируем стоимость и сроки."],["Решение","Ведём дело и держим вас в курсе."]]},
+uz:{demo:"ADOLAT SARI uchun sayt demo-konsepti. Bu byuroning rasmiy sayti emas — Olimjon G'ulomov tayyorlagan namuna.",kind:"ADVOKATLIK BYUROSI",nServices:"Xizmatlar",nHow:"Qanday ishlaymiz",nContact:"Aloqa",cta:"Konsultatsiyaga yozilish",eyebrow:"Advokatlik byurosi · Toshkent",h1:"Sudda va biznesda manfaatlaringizni himoya qilamiz",sub:"Fuqarolar va kompaniyalar uchun konsultatsiya, sudda vakillik va bitimlarni kuzatib borish. Ofis Toshkentning Mirobod tumanida.",f1:"Toshkentdagi ofis",f2b:"09:00–18:00",f2:"tushlik 13–14",f3:"uch tilda maslahat beramiz",sH:"Qaysi masalalar bilan murojaat qilishadi",sL:"Ishni boshlashdan oldin vaziyatni tahlil qilib, xavf va real imkoniyatlarni aytamiz.",sNote:"* Xizmatlar ro'yxati — namuna. Haqiqiy saytda sizning yo'nalishlaringiz va narxlaringiz bo'ladi.",hH:"Qo'ng'iroqdan yechimgacha to'rt qadam",cH:"Konsultatsiyaga yoziling",cL:"Ariza qoldiring — u darhol advokatga Telegram orqali keladi.",addr:"Manzil",tel:"Telefonlar",hours:"Ish vaqti",hoursV:"09:00–18:00, tushlik 13:00–14:00",fH:"Konsultatsiya uchun ariza",fName:"Ismingiz",fPhone:"Telefon",fTopic:"Mavzu",fMsg:"Vaziyatni qisqacha yozing",fSend:"Arizani yuborish",fOk:"Rahmat! Demoda ariza yuborilmaydi. Haqiqiy saytda u advokatga Telegramga keladi.",foot:"Demo · ommaviy oferta emas",
+svc:[["Fuqarolik nizolari","Shartnomalar, qarzlar, mulk, iste'molchi huquqlari."],["Oilaviy ishlar","Ajrashish, aliment, mulkni bo'lish, bolalar bo'yicha nizolar."],["Jinoiy himoya","Tergov va sudda himoya, hukmlarni shikoyat qilish."],["Biznesni kuzatib borish","Ro'yxatdan o'tish, shartnomalar, tekshiruvlar."],["Mehnat nizolari","Ishdan bo'shatish, ish haqi qarzi, ishga tiklash."],["Ko'chmas mulk","Obyektni tekshirish, oldi-sotdi, meros."]],
+steps:[["Ariza","Qo'ng'iroq qilasiz yoki saytda ariza qoldirasiz."],["Konsultatsiya","Hujjatlar va vaziyatni ko'rib chiqamiz."],["Reja va shartnoma","Narx va muddatlarni belgilaymiz."],["Yechim","Ishni olib boramiz va xabardor qilamiz."]]},
+en:{demo:"Website concept demo for ADOLAT SARI. Not the firm's official site — a sample prepared by Olimjon Gulomov.",kind:"LAW OFFICE",nServices:"Services",nHow:"How we work",nContact:"Contact",cta:"Book a consultation",eyebrow:"Law office · Tashkent",h1:"Protecting your interests in court and in business",sub:"Consultations, court representation and transaction support for individuals and companies. Office in Mirabad district, Tashkent.",f1:"office in Tashkent",f2b:"09:00–18:00",f2:"lunch 13–14",f3:"advice in three languages",sH:"What clients come to us with",sL:"We review your situation and explain the risks and realistic outcomes before any work starts.",sNote:"* Service list is a placeholder. The real site will show your practice areas and prices.",hH:"Four steps from first call to resolution",cH:"Book a consultation",cL:"Leave a request — it goes straight to a lawyer's Telegram.",addr:"Address",tel:"Phones",hours:"Working hours",hoursV:"09:00–18:00, lunch 13:00–14:00",fH:"Consultation request",fName:"Your name",fPhone:"Phone",fTopic:"Topic",fMsg:"Briefly describe the situation",fSend:"Send request",fOk:"Thank you! The demo does not send requests. On the real site it goes to a lawyer's Telegram.",foot:"Demo · not a public offer",
+svc:[["Civil disputes","Contracts, debts, property, consumer rights."],["Family matters","Divorce, alimony, division of property, child disputes."],["Criminal defence","Defence during investigation and trial, appeals."],["Business support","Registration, contracts, inspections, corporate disputes."],["Employment disputes","Dismissal, unpaid wages, reinstatement."],["Real estate","Due diligence, sale and purchase, inheritance."]],
+steps:[["Request","Call us or leave a request online."],["Consultation","We review documents and the situation."],["Plan & contract","We agree on cost and timeline."],["Resolution","We handle the case and keep you updated."]]}};
+function setLang(l){const d=T[l];document.documentElement.lang=l;
+document.querySelectorAll('[data-i]').forEach(e=>{if(d[e.dataset.i]!==undefined)e.textContent=d[e.dataset.i]});
+document.getElementById('svc').innerHTML=d.svc.map((s,i)=>`<div class="card"><i>${String(i+1).padStart(2,'0')}</i><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+document.getElementById('steps').innerHTML=d.steps.map(s=>`<div class="step"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+document.getElementById('topics').innerHTML=d.svc.map(s=>`<option>${s[0]}</option>`).join('');
+document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+try{localStorage.setItem('lang',l)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let L='ru';try{L=localStorage.getItem('lang')||'ru'}catch(e){}setLang(L);
+</script>
+</body>
+</html>
