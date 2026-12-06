@@ -70,6 +70,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:860px){.links{display:none}.grid,.steps{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
 @media(max-width:560px){.grid,.steps{grid-template-columns:1fr}.right .btn{display:none}.hero{padding:64px 0 76px}}
 .hero{text-align:center}.hero h1,.hero p{margin-left:auto;margin-right:auto}.cta{justify-content:center}.card,form,.facts{border-radius:14px}.grid{grid-template-columns:repeat(3,1fr)}header{background:#12143a}footer{background:#0d0f2c}
+
+/*FX*/
+@media (prefers-reduced-motion:no-preference){
+.rv{opacity:0;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1),filter .8s ease,clip-path .9s ease}
+.rv.in{opacity:1;transform:none;filter:none;clip-path:inset(0 0 0 0)}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.hero .eyebrow,.hero h1,.hero p,.hero .cta{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.hero h1{animation-delay:.12s}.hero p{animation-delay:.26s}.hero .cta{animation-delay:.4s}
+.btn{transition:transform .2s,background .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px)}
+}
+@media (prefers-reduced-motion:no-preference){.rv{transform:perspective(700px) rotateX(-28deg) translateY(24px);transform-origin:50% 0}}
+
+.hero{background:linear-gradient(120deg,#12143a,#2b2f78,#4b3fb5,#12143a);background-size:300% 300%}
+@media (prefers-reduced-motion:no-preference){@keyframes au{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}.hero{animation:au 14s ease infinite}}
+.card{background:rgba(255,255,255,.7);backdrop-filter:blur(8px);border:1px solid #fff;box-shadow:0 10px 32px #6c5ce722}.card:hover{transform:translateY(-6px) scale(1.02)}
+section:not(.dark){background:radial-gradient(circle at 10% 0,#e9e6ff,transparent 45%),var(--paper)}
+.steps{grid-template-columns:repeat(4,1fr)}.step{border-top:0;background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 20px #6c5ce714}
 </style>
 </head>
 <body>
@@ -155,5 +172,8 @@ try{localStorage.setItem('lang',l)}catch(e){}}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
 let L='ru';try{L=localStorage.getItem('lang')||'ru'}catch(e){}setLang(L);
 </script>
+<script>(function(){try{var q=['.facts div','.grid .card','.steps .step','section h2','.lead','.info div','form'];var els=[];q.forEach(function(s){document.querySelectorAll(s).forEach(function(e,i){e.classList.add('rv');e.style.transitionDelay=(i%4)*90+'ms';els.push(e)})});
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)});}catch(e){document.querySelectorAll('.rv').forEach(function(x){x.classList.add('in')})}})();</script>
 </body>
 </html>
